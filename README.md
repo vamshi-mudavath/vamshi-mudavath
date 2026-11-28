@@ -23,7 +23,7 @@ B.Tech graduate in Artificial Intelligence and Data Science (CMR College of Engi
 ## Certifications & workshops
 
 - Data Analytics Essentials, Cisco (November 2023)
-- Workshop: Digital Transformation Roadmap for Entrepreneurs/MSMEs, CDBM (ni-msme)
+- Workshop: Digital Transformation Roadmap for Entrepreneurs/MSMEs, CDBM (ni-msme) · 1-day workshop, ni-msme campus, Hyderabad (7 August 2026)
 
 ## Skills
 
