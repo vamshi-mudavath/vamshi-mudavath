@@ -4,7 +4,7 @@
 
 B.Tech graduate in Artificial Intelligence and Data Science (CMR College of Engineering & Technology, Hyderabad, CGPA 7.01). I build end-to-end projects in data analytics, machine learning, NLP and computer vision. I'm open to **Machine Learning Engineer** and **Data Analyst** roles.
 
-📍 Hyderabad, India · ✉️ [vamshimudavath881@gmail.com](mailto:vamshimudavath881@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/vamshi-mudavath-225277447)
+📍 Hyderabad, India · ✉️ [vamshimudavath2026@gmail.com](mailto:vamshimudavath2026@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/vamshi-mudavath-225277447)
 
 ## Projects
 
