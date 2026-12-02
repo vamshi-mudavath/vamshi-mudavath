@@ -12,11 +12,11 @@ Python, SQL, MySQL, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Power BI, 
 
 ## Projects
 
-**[Customer Shopping Behavior Analysis](https://github.com/vamshi-mudavath/customer-shopping-behavior-analysis)** | Python, SQL, Power BI
+**[Customer Spending Pattern Analysis](https://github.com/vamshi-mudavath/customer-shopping-behavior-analysis)** | Python, SQL, Power BI
 - Cleaned and analysed 3,900 retail purchase records in Python and answered 13 business questions in SQL.
 - Built a Power BI dashboard showing revenue, customers and sales by category and age group.
 
-**[Customer Churn Analysis](https://github.com/vamshi-mudavath/customer-churn-analysis)** | Python, SQL
+**[Customer Retention Intelligence Dashboard](https://github.com/vamshi-mudavath/customer-churn-analysis)** | Python, SQL
 - Combined customer, subscription and support data and found a churn rate of 28.6%.
 - Showed that monthly-plan customers left far more often than annual ones (55.6% vs 8.3%) and built a dashboard.
 
